@@ -1,0 +1,16 @@
+services:
+  container1:
+    image: alpine
+    command: ["sleep", "infinity"]
+    networks:
+      - training-network
+
+  container2:
+    image: alpine
+    command: ["sleep", "infinity"]
+    networks:
+      - training-network
+
+networks:
+  training-network:
+    driver: bridge
