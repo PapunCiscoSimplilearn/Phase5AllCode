@@ -8,6 +8,7 @@ This workspace contains runnable projects for the Docker and Docker Compose exer
 | --- | --- |
 | `python-docker-demo/` | Build and run a small Python script in a custom image |
 | `fastapi-docker/` | Build and run a FastAPI image with Docker CLI commands |
+| `kubernetes-basics/` | Learn Kubernetes clusters, Pods, ReplicaSets, Deployments, labels, and selectors |
 | `docker-compose-demo/` | Run one Nginx service with Compose |
 | `compose-multiple/` | Run multiple containers from the same image |
 | `compose-mysql/` | Configure MySQL with environment variables |
@@ -163,3 +164,7 @@ docker compose up -d --build
 Open <http://localhost:8000/docs>. After changing `main.py`, run `docker compose up -d --build` again. Finish with `docker compose down`.
 
 Compose defines how services, images, ports, networks, volumes, and environment variables fit together. A Dockerfile describes how to build one image; Compose describes how to run and connect one or more services. `build` builds a custom image from a Dockerfile, while `image` selects a published or already-built image (or names the result of a build).
+
+## Kubernetes basics
+
+See [`kubernetes-basics/README.md`](kubernetes-basics/README.md) for the cluster, node, Pod, ReplicaSet, Deployment, label, and selector exercises. It includes declarative YAML manifests and `kubectl` commands for creating, inspecting, scaling, and cleaning up resources.
