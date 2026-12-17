@@ -1,0 +1,26 @@
+# Python
+**/.venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+coverage/
+*.db
+*.sqlite3
+
+# Node and build output
+**/node_modules/
+**/dist/
+npm-debug.log*
+*.log
+
+# Local configuration, credentials, and keys
+.env
+.env.*
+!.env.example
+k8s/secret.yaml
+*.pem
+
+# Editor and OS files
+.vscode/
+.DS_Store

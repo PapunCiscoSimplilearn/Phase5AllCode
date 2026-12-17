@@ -6,6 +6,7 @@ This workspace contains runnable projects for the Docker and Docker Compose exer
 
 | Folder | What it demonstrates |
 | --- | --- |
+| `employee-k8s-project/` | Full React, FastAPI, MySQL, Docker, Kubernetes, and AWS deployment lab |
 | `python-docker-demo/` | Build and run a small Python script in a custom image |
 | `fastapi-docker/` | Build and run a FastAPI image with Docker CLI commands |
 | `kubernetes-basics/` | Learn Kubernetes clusters, Pods, ReplicaSets, Deployments, labels, and selectors |
